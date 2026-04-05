@@ -12,7 +12,7 @@
 - 💬 Ask me about **Web Development, AI Agents, AI Chatbots.**
 - 📫 Reach out to me at: <a href="mailto:aliyanjabbardev@gmail.com">aliyanjabbardev@gmail.com</a>
 - 📄 Dive into my experiences with my [Resume](https://aliyan-jabbar-portfolio.vercel.app/assets/AliyanJabbarResume.pdf)
-- ⚡ Fun fact: Apart from coding, I'm also a big **Cricket Lover**!
+- ⚡ Hobbies: Apart from coding, I'm also a big **Cricket Lover**, a small **Chess Player** & **Magic Cube Solver**
 <br>
 <br>
 
