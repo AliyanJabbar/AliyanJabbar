@@ -29,17 +29,26 @@
 ## 🤝🏻 Connect with Me
 
 <p align="left">
-<a href="mailto:aliyanjabbardev@gmail.com" style="text-decoration:none">
-  <img height="30" src = "https://img.shields.io/badge/gmail-c14438?&style=for-the-badge&logo=gmail&logoColor=white">
-</a>
 <a href="https://www.linkedin.com/in/aliyan-jabbar" style="text-decoration:none">
   <img height="30" src="https://img.shields.io/badge/linkedin-blue.svg?&style=for-the-badge&logo=LinkedIn&logoColor=white" />
+</a>
+<a href="https://www.facebook.com/AliyanJabbarKhan/" style="text-decoration:none">
+  <img height="30" src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white">
+</a>
+<a href="https://www.youtube.com/@AliyanExplains/" style="text-decoration:none">
+  <img height="30" src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white">
+</a>
+<a href="https://www.instagram.com/aliyanjabbarkhan/" style="text-decoration:none">
+  <img height="30" src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white">
 </a>
 <a href="https://x.com/aliyanjabbar_ai" style="text-decoration:none">
   <img height="30" src ="https://img.shields.io/badge/twitter-black.svg?&style=for-the-badge&logo=x&logoColor=white">
 </a>
 <a href="https://discord.com/users/1209465617053122560" style="text-decoration:none">
   <img height="30" src="https://img.shields.io/badge/discord-darkblue.svg?&style=for-the-badge&logo=discord&logoColor=white" />
+</a>
+<a href="mailto:aliyanjabbardev@gmail.com" style="text-decoration:none">
+  <img height="30" src = "https://img.shields.io/badge/gmail-c14438?&style=for-the-badge&logo=gmail&logoColor=white">
 </a>
 </p>
 
