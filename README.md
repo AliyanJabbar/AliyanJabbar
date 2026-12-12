@@ -1,6 +1,6 @@
 <!---------------------------- Typewriter animation ----------------------------->
 # Hello👋, It's me Aliyan Jabbar!😇
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair&weight=700&size=28&duration=3000&pause=1000&width=435&lines=I+develop+Websites;I+develop+AI+Automations;I+develop+AI+Agents;I+develop+Softwares)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair&weight=800&size=30&duration=3000&pause=1000&width=435&lines=I+Develop+Websites;I+Develop+AI+Agents;I+Develop+Softwares;I+Develop+AI+Automations)](https://git.io/typing-svg)
 
 
 <!---------------------------- About Me ----------------------------->
